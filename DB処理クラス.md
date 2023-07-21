@@ -5,7 +5,7 @@
 DB処理について
 
 
-# Userクラス (User_modle.php)
+## Userクラス (User_modle.php)
 User関連のDB処理を担当する インスタンス化した時点ですでにDBに接続されている 
 
 
